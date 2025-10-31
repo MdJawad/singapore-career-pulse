@@ -58,7 +58,7 @@ st.markdown("""
 @st.cache_data
 def load_data():
     """Load the processed data with caching"""
-    data_path = Path('../data/cleaned_job_data.csv')
+    data_path = Path('data/cleaned_job_data.csv')
 
     if not data_path.exists():
         st.error("❌ Processed data not found! Please run `python process_data.py` first.")
