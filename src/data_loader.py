@@ -65,7 +65,7 @@ class JobDataLoader:
         print("\n" + "="*60)
         print("DATASET OVERVIEW")
         print("="*60)
-        print(f"Shape: {self.df.shape[0]:,} rows × {self.df.shape[1]} columns")
+        print(f"Shape: {self.df.shape[0]:,} rows Ã— {self.df.shape[1]} columns")
         print(f"Memory Usage: {self.df.memory_usage(deep=True).sum() / 1024**2:.2f} MB")
         print("\n" + "-"*60)
         print("COLUMN INFORMATION")

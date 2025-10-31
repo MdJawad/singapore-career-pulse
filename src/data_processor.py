@@ -136,7 +136,7 @@ class JobDataProcessor:
             self.df['metadata_repostCount'].fillna(0, inplace=True)
 
         final_rows = len(self.df)
-        print(f"   Handled missing values (rows: {initial_rows:,} ’ {final_rows:,})")
+        print(f"   Handled missing values (rows: {initial_rows:,} Â’ {final_rows:,})")
 
         return self.df
 
@@ -186,7 +186,7 @@ class JobDataProcessor:
                 self.df = self.df[(z_scores < multiplier) | self.df[col].isna()]
 
         final_rows = len(self.df)
-        print(f"   Total rows: {initial_rows:,} ’ {final_rows:,} (removed {initial_rows - final_rows:,})")
+        print(f"   Total rows: {initial_rows:,} Â’ {final_rows:,} (removed {initial_rows - final_rows:,})")
 
         return self.df
 
@@ -228,7 +228,7 @@ class JobDataProcessor:
         print("\n" + "="*60)
         print("STARTING DATA PROCESSING PIPELINE")
         print("="*60)
-        print(f"Initial shape: {self.original_shape[0]:,} rows × {self.original_shape[1]} columns\n")
+        print(f"Initial shape: {self.original_shape[0]:,} rows Ã— {self.original_shape[1]} columns\n")
 
         self.parse_categories()
         self.convert_data_types()
@@ -241,7 +241,7 @@ class JobDataProcessor:
         print("\n" + "="*60)
         print("PROCESSING COMPLETE")
         print("="*60)
-        print(f"Final shape: {self.df.shape[0]:,} rows × {self.df.shape[1]} columns")
+        print(f"Final shape: {self.df.shape[0]:,} rows Ã— {self.df.shape[1]} columns")
         print(f"Rows retained: {len(self.df) / self.original_shape[0] * 100:.1f}%")
         print("="*60 + "\n")
 

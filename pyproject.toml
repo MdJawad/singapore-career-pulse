@@ -1,0 +1,66 @@
+[project]
+name = "singapore-career-pulse"
+version = "1.0.0"
+description = "Interactive data analytics dashboard for Singapore's job market"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+keywords = ["data-analysis", "eda", "visualization", "streamlit", "singapore", "jobs"]
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Education",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Visualization",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+
+dependencies = [
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "plotly>=5.14.0",
+    "streamlit>=1.24.0",
+    "wordcloud>=1.9.0",
+    "python-dateutil>=2.8.0",
+    "openpyxl>=3.1.0",
+    "jupyter>=1.0.0",
+    "ipykernel>=6.0.0",
+    "scikit-learn>=1.3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/singapore-career-pulse"
+Documentation = "https://github.com/yourusername/singapore-career-pulse#readme"
+Repository = "https://github.com/yourusername/singapore-career-pulse"
+Issues = "https://github.com/yourusername/singapore-career-pulse/issues"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.black]
+line-length = 100
+target-version = ['py38', 'py39', 'py310', 'py311']
+
+[tool.ruff]
+line-length = 100
+target-version = "py38"

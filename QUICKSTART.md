@@ -1,18 +1,24 @@
 # 🚀 Quick Start Guide
 ## Singapore Career Pulse Dashboard
 
-### ⚡ 5-Minute Setup
+### ⚡ 3-Minute Setup with UV (Recommended)
 
-#### Step 1: Install Dependencies (1 minute)
+#### Step 1: Install UV & Dependencies (30 seconds)
 
 ```bash
-pip install -r requirements.txt
+# Install UV (if not already installed)
+curl -LsSf https://astral.sh/uv/install.sh | sh  # macOS/Linux
+# or
+pip install uv  # Alternative
+
+# Install all dependencies
+uv sync
 ```
 
 #### Step 2: Process Data (2-3 minutes)
 
 ```bash
-python process_data.py
+uv run python process_data.py
 ```
 
 **Choose option:**
@@ -22,10 +28,46 @@ python process_data.py
 #### Step 3: Launch Dashboard (30 seconds)
 
 ```bash
-streamlit run streamlit_app/app.py
+uv run streamlit run streamlit_app/app.py
 ```
 
 Dashboard opens at: `http://localhost:8501`
+
+---
+
+### 📦 Alternative: Traditional pip Setup (5 minutes)
+
+<details>
+<summary>Click to expand pip instructions</summary>
+
+#### Step 1: Install Dependencies (1 minute)
+
+```bash
+# Create virtual environment
+python -m venv venv
+
+# Activate it
+source venv/bin/activate  # macOS/Linux
+# or
+venv\Scripts\activate  # Windows
+
+# Install dependencies
+pip install -r requirements.txt
+```
+
+#### Step 2: Process Data (2-3 minutes)
+
+```bash
+python process_data.py
+```
+
+#### Step 3: Launch Dashboard (30 seconds)
+
+```bash
+streamlit run streamlit_app/app.py
+```
+
+</details>
 
 ---
 
@@ -104,7 +146,10 @@ ls data/SGJobData.csv
 
 ### Module not found
 ```bash
-# Make sure you installed requirements
+# With UV
+uv sync
+
+# Or with pip
 pip install -r requirements.txt
 ```
 
@@ -112,6 +157,11 @@ pip install -r requirements.txt
 ```bash
 # Check if another instance is running
 # Try a different port
+
+# With UV
+uv run streamlit run streamlit_app/app.py --server.port 8502
+
+# Or regular
 streamlit run streamlit_app/app.py --server.port 8502
 ```
 

@@ -49,7 +49,10 @@ singapore_career_pulse/
 │   └── reports/                      # Generated reports
 │
 ├── process_data.py                   # Data processing script
-├── requirements.txt                  # Python dependencies
+├── setup.sh                          # Automated setup (macOS/Linux)
+├── setup.ps1                         # Automated setup (Windows)
+├── pyproject.toml                    # Project metadata & dependencies (UV)
+├── requirements.txt                  # Python dependencies (pip)
 ├── PROJECT_PLAN.md                   # Detailed project plan
 └── README.md                         # This file
 ```
@@ -59,18 +62,95 @@ singapore_career_pulse/
 ### Prerequisites
 
 - Python 3.8 or higher
-- pip package manager
+- [uv](https://docs.astral.sh/uv/) - Fast Python package installer (recommended)
+  - Or pip as an alternative
 - 4GB+ RAM (for processing full dataset)
+
+> **💡 Why UV?**
+>
+> We recommend using [UV](https://docs.astral.sh/uv/) for this project because it's:
+> - **⚡ 10-100x faster** than pip for dependency resolution and installation
+> - **🎯 Simple** - one command (`uv sync`) to create venv and install everything
+> - **🔒 Reliable** - deterministic installs with lock files
+> - **🚀 Modern** - built in Rust, designed for Python package management
+>
+> UV is developed by Astral (creators of Ruff) and is becoming the standard for modern Python projects.
 
 ### Installation
 
-1. **Clone or navigate to the project directory**
+#### ⚡ Automated Setup (Easiest!)
+
+We provide setup scripts that automate the entire installation process:
+
+**macOS/Linux:**
+```bash
+./setup.sh
+```
+
+**Windows PowerShell:**
+```powershell
+.\setup.ps1
+```
+
+These scripts will:
+- Install UV (if not already installed)
+- Create a virtual environment
+- Install all dependencies
+
+---
+
+#### 🔧 Manual Setup with UV (Recommended - Much Faster!)
+
+1. **Install UV if you haven't already**
+
+```bash
+# On macOS/Linux
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# On Windows
+powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
+
+# Or with pip
+pip install uv
+```
+
+2. **Navigate to the project directory**
 
 ```bash
 cd singapore_career_pulse
 ```
 
-2. **Create a virtual environment (recommended)**
+3. **Create virtual environment and install dependencies (one command!)**
+
+```bash
+# UV automatically creates a venv and installs all dependencies
+uv sync
+```
+
+That's it! UV will create a `.venv` folder and install everything.
+
+4. **Activate the virtual environment**
+
+```bash
+# On macOS/Linux
+source .venv/bin/activate
+
+# On Windows
+.venv\Scripts\activate
+```
+
+#### Using pip (Alternative)
+
+<details>
+<summary>Click to expand pip installation instructions</summary>
+
+1. **Navigate to the project directory**
+
+```bash
+cd singapore_career_pulse
+```
+
+2. **Create a virtual environment**
 
 ```bash
 python -m venv venv
@@ -88,13 +168,25 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
+</details>
+
 ### Running the Project
+
+> **Note**: If using UV, you can run Python commands directly with `uv run` without activating the venv:
+> ```bash
+> uv run python process_data.py
+> uv run streamlit run streamlit_app/app.py
+> ```
 
 #### Step 1: Process the Data
 
 First, run the data processing pipeline to clean and prepare the dataset:
 
 ```bash
+# With UV (no need to activate venv)
+uv run python process_data.py
+
+# Or with activated venv
 python process_data.py
 ```
 
@@ -107,6 +199,10 @@ This will create `data/cleaned_job_data.csv` with all engineered features.
 #### Step 2: Launch the Dashboard
 
 ```bash
+# With UV
+uv run streamlit run streamlit_app/app.py
+
+# Or with activated venv
 streamlit run streamlit_app/app.py
 ```
 
@@ -117,6 +213,10 @@ The dashboard will automatically open in your browser at `http://localhost:8501`
 To run the Jupyter notebooks:
 
 ```bash
+# With UV
+uv run jupyter notebook notebooks/01_data_processing_and_eda.ipynb
+
+# Or with activated venv
 jupyter notebook notebooks/01_data_processing_and_eda.ipynb
 ```
 
