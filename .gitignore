@@ -27,10 +27,32 @@ wheels/
 .ipynb_checkpoints
 *.ipynb_checkpoints/
 
-# Data files (large)
-data/SGJobData.csv
-data/cleaned_job_data.csv
-*.csv.zip
+# Data files and datasets
+# Ignore entire data directory
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.hdf5
+*.h5
+*.db
+*.sqlite
+*.sqlite3
+*.pickle
+*.pkl
+*.arrow
+*.tsv
+*.dat
+*.zip
+*.tar.gz
+*.7z
+*.rar
+
+# Mac metadata
+__MACOSX/
+._*
 
 # IDE
 .vscode/
