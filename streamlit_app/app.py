@@ -119,7 +119,7 @@ with st.sidebar:
 
     st.markdown("---")
     st.markdown("### About")
-    st.info("This dashboard analyzes 1M+ job postings from Singapore's MyCareersFuture portal to uncover insights about the job market.")
+    st.info("This dashboard analyzes 1M+ job postings from a public Singapore job portal to uncover insights about the job market.")
 
 # Apply filters
 filtered_df = df.copy()
@@ -562,6 +562,6 @@ st.markdown("---")
 st.markdown("""
 <div style='text-align: center; color: #666; padding: 2rem 0;'>
     <p><strong>Singapore Career Pulse</strong> | Data Analytics Dashboard</p>
-    <p>Data source: MyCareersFuture (MCF) Portal | For educational purposes</p>
+    <p>Data source: Public Singapore job market data | For educational purposes</p>
 </div>
 """, unsafe_allow_html=True)

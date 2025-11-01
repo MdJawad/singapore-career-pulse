@@ -8,7 +8,7 @@
 
 ## 🎯 Project Overview
 
-Singapore Career Pulse is a comprehensive data analytics project that explores 1M+ job postings from Singapore's MyCareersFuture (MCF) portal. The project demonstrates modern EDA (Exploratory Data Analysis) techniques using Python, Pandas, Seaborn, Matplotlib, and Plotly, presented through an interactive Streamlit dashboard.
+Singapore Career Pulse is a comprehensive data analytics project that explores 1M+ job postings from a public Singapore job portal. The project demonstrates modern EDA (Exploratory Data Analysis) techniques using Python, Pandas, Seaborn, Matplotlib, and Plotly, presented through an interactive Streamlit dashboard.
 
 ### Key Features
 
@@ -357,11 +357,11 @@ This is an educational project. Feel free to:
 
 ## 📄 License
 
-This project is for educational purposes. The data is sourced from Singapore's MyCareersFuture portal.
+This project is for educational purposes. The dataset is publicly available Singapore job market data.
 
 ## 🙏 Acknowledgments
 
-- **Data Source**: MyCareersFuture (MCF) Portal - Singapore Government
+- **Data Source**: Public Singapore job market data
 - **Inspiration**: Modern data analytics and storytelling practices
 - **Purpose**: Educational demonstration of EDA techniques
 

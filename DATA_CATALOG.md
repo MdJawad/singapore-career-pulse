@@ -3,7 +3,7 @@
 ## Dataset Overview
 
 **Dataset Name:** SGJobData.csv
-**Source:** MyCareersFuture (MCF) Portal - Singapore
+**Source:** Public Singapore job portal
 **File Size:** 266.6 MB
 **Total Records:** 1,048,853 job postings
 **Time Period:** 2023
@@ -12,7 +12,7 @@
 
 ## Description
 
-This dataset contains comprehensive job posting information from Singapore's national job portal, MyCareersFuture (MCF). It captures detailed information about job opportunities across various industries, including job characteristics, salary ranges, company information, posting metadata, and engagement metrics. The dataset provides valuable insights into Singapore's employment landscape, hiring trends, and labor market dynamics.
+This dataset contains comprehensive job posting information from a public Singapore job portal. It captures detailed information about job opportunities across various industries, including job characteristics, salary ranges, company information, posting metadata, and engagement metrics. The dataset provides valuable insights into Singapore's employment landscape, hiring trends, and labor market dynamics.
 
 ## Use Cases
 
@@ -172,9 +172,9 @@ job_data <- fread("SGJobData.csv")
 
 ## License & Attribution
 
-**Source:** MyCareersFuture (MCF) Portal - Singapore Government
+**Source:** Public Singapore job market data
 **Intended Use:** Research, Analysis, Educational purposes
-**Attribution:** Please cite the source as MyCareersFuture Portal when using this dataset
+**Attribution:** For educational and research purposes only
 
 ## Contact & Support
 

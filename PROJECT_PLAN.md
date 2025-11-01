@@ -5,7 +5,7 @@
 
 **Target Audience:** Students learning EDA techniques and data storytelling
 **Tools:** Python, Pandas, Seaborn, Matplotlib, Plotly, Streamlit
-**Dataset:** 1M+ Singapore job postings from MyCareersFuture (2023)
+**Dataset:** 1M+ Singapore job postings from a public job portal (2023)
 
 ---
 
