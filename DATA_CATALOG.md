@@ -176,12 +176,7 @@ job_data <- fread("SGJobData.csv")
 **Intended Use:** Research, Analysis, Educational purposes
 **Attribution:** For educational and research purposes only
 
-## Contact & Support
-
-For questions about this dataset or data catalog, please contact the data steward or repository administrator.
-
 ---
 
 **Version:** 1.0
 **Catalog Created:** 2025-10-31
-**Catalog Author:** Data Analyst

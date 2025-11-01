@@ -359,19 +359,6 @@ This is an educational project. Feel free to:
 
 This project is for educational purposes. The dataset is publicly available Singapore job market data.
 
-## 🙏 Acknowledgments
-
-- **Data Source**: Public Singapore job market data
-- **Inspiration**: Modern data analytics and storytelling practices
-- **Purpose**: Educational demonstration of EDA techniques
-
-## 📞 Contact & Support
-
-For questions or feedback:
-- Review the documentation in `PROJECT_PLAN.md`
-- Check the data catalog in `DATA_CATALOG.md`
-- Explore the Jupyter notebooks for detailed analysis
-
 ## 🎯 Learning Outcomes
 
 After completing this project, you will understand:
